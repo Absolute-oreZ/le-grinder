@@ -35,3 +35,7 @@ build/
 ### Secrets ###
 **/secrets.yml
 *.secrets.yml
+
+### Secrets ###
+logs/
+*.log

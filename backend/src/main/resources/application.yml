@@ -4,10 +4,16 @@ spring:
   servlet:
     multipart:
       max-file-size: 5MB
+  output:
+    ansi:
+      enabled: always
   config:
     import: "optional:secrets.yml"
 
 logging:
+  file:
+    path: logs
+    name: logs/application.log
   level:
     org.springframework.web: DEBUG
     com.fasterxml.jackson: DEBUG
